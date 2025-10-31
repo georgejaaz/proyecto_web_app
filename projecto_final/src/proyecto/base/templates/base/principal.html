@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Pendientes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&family=Lato:ital,wght@0,400;1,300&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-color: #F0BAAF;
+            font-family: 'Abel', sans-serif;
+            padding-top: 60px;
+        }
+
+        .container{
+             max-width: 550px;
+             margin: auto;
+             background-color: #FCE8E3;
+             -webkit-box-shadow: 2px 2px 13px 4px rgba(0,0,0,0.21);
+             box-shadow: 2px 2px 13px -4px rgba(0,0,0,0.21);
+        }
+
+        h2,h3,h4,h5,h6{
+                font-family: 'Lato', sans-serif;
+                font-style: italic;
+        }
+
+        a,p{
+            color: #694A4A;
+            }
+        .barra-superior{
+            display:flex;
+            justify-content: space-between;
+            color: #ffffff;
+            padding: 10px;
+            border-radius: 5px 5px 0 px 0 px;
+            background: linear-gradient(90deg, #DB7860 0%, #E35736 43%, #E35736 100%);
+        }
+
+        .barra-superior input{
+            color: rgb(255,255,255);
+            text-decoration: none;
+        }
+
+        label{
+            padding-top: 10 px !important;
+            display: block;
+            }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        {% block content %}
+
+        {% endblock content %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{% extends 'base/principal.html' %}
+{% block content %}
+
+<a href="{% url 'tareas' %}">Volver</a>
+
+<form action="" method="POST">
+    {% csrf_token %} <!-- evita robo de token -->
+    {{form.as_p}}
+    <input type="submit" value="Enviar">
+</form>
+
+
+{% endblock content %}
